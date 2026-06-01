@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/Crime_City/static/css/main.b7369733.css",
+    "main.js": "/Crime_City/static/js/main.dd2ec4d1.js",
+    "index.html": "/Crime_City/index.html",
+    "main.b7369733.css.map": "/Crime_City/static/css/main.b7369733.css.map",
+    "main.dd2ec4d1.js.map": "/Crime_City/static/js/main.dd2ec4d1.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.b7369733.css",
+    "static/js/main.dd2ec4d1.js"
+  ]
+}
